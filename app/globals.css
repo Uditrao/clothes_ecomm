@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --background: #FAF9F6;  /* brand-cream */
+    --foreground: #0F0E0C;  /* brand-dark */
+    --accent: #C8A96E;      /* brand-gold */
+    --accent-dark: #A8893E;
+    --muted: #8A8580;
+    --border: #E8E4DC;
+    --surface: #F2EFE8;
+  }
+}
+
+@theme {
+  --color-brand-gold: #C8A96E;
+  --color-brand-gold-dark: #A8893E;
+  --color-brand-cream: #FAF9F6;
+  --color-brand-dark: #0F0E0C;
+  --color-brand-surface: #F2EFE8;
+  --color-brand-muted: #8A8580;
+  --color-brand-border: #E8E4DC;
+
+  --animate-marquee: marquee 25s linear infinite;
+  --animate-fade-up: fade-up 0.6s ease forwards;
+  --animate-fade-in: fade-in 0.4s ease forwards;
+
+  @keyframes marquee {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-50%); }
+  }
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  overflow-x: hidden;
+}
